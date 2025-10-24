@@ -1,0 +1,167 @@
+{
+  "cafe_name": "Café Morena",
+  "menu_sections": [
+    {
+      "section": "International Breakfast Classics",
+      "description": "40 years of tradition serving Berlin's most diverse breakfast menu",
+      "items": [
+        {
+          "name": "Continental Breakfast",
+          "description": "Fresh croissants, artisan breads, butter, jam, honey, cheese, and cold cuts",
+          "price": "€9.50",
+          "dietary": ["vegetarian-option"],
+          "popular": true
+        },
+        {
+          "name": "German Breakfast",
+          "description": "Traditional German breads, Wurst, cheese selection, soft-boiled egg, and butter",
+          "price": "€10.90",
+          "dietary": []
+        },
+        {
+          "name": "Spanish Breakfast",
+          "description": "Pan con tomate, jamón serrano, manchego cheese, olives, and fresh orange juice",
+          "price": "€11.50",
+          "dietary": []
+        },
+        {
+          "name": "Italian Breakfast",
+          "description": "Focaccia, prosciutto, mozzarella, fresh tomatoes, basil, and cappuccino",
+          "price": "€10.50",
+          "dietary": []
+        },
+        {
+          "name": "Turkish Breakfast",
+          "description": "Simit, beyaz peynir, olives, tomatoes, cucumber, honey, kaymak, and çay",
+          "price": "€12.90",
+          "dietary": ["vegetarian"],
+          "popular": true
+        },
+        {
+          "name": "American Breakfast",
+          "description": "Scrambled eggs, crispy bacon, hash browns, pancakes with maple syrup, and coffee",
+          "price": "€13.50",
+          "dietary": []
+        }
+      ]
+    },
+    {
+      "section": "Specialty Coffee & Beverages",
+      "description": "Organic fair-trade coffee and artisan teas",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Rich Italian blend",
+          "price": "€2.50",
+          "dietary": ["vegan"]
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk foam",
+          "price": "€3.50",
+          "dietary": ["vegetarian", "vegan-option"]
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Layered espresso with steamed milk",
+          "price": "€3.90",
+          "dietary": ["vegetarian", "vegan-option"]
+        },
+        {
+          "name": "Turkish Coffee",
+          "description": "Traditional preparation",
+          "price": "€3.20",
+          "dietary": ["vegan"]
+        },
+        {
+          "name": "Fresh Orange Juice",
+          "description": "Freshly squeezed",
+          "price": "€4.50",
+          "dietary": ["vegan", "gluten-free"]
+        },
+        {
+          "name": "Moroccan Mint Tea",
+          "description": "Traditional preparation with fresh mint",
+          "price": "€3.80",
+          "dietary": ["vegan", "gluten-free"]
+        }
+      ]
+    },
+    {
+      "section": "Lunch & All-Day Dining",
+      "description": "Available from 12:00 PM onwards",
+      "items": [
+        {
+          "name": "Classic Burger",
+          "description": "Beef patty, lettuce, tomato, onion, pickles, and fries",
+          "price": "€11.90",
+          "dietary": []
+        },
+        {
+          "name": "Veggie Burger",
+          "description": "House-made patty, grilled vegetables, hummus, and fries",
+          "price": "€10.90",
+          "dietary": ["vegetarian", "vegan-option"],
+          "popular": true
+        },
+        {
+          "name": "Mediterranean Pasta",
+          "description": "Penne with sun-dried tomatoes, olives, feta, and basil",
+          "price": "€12.50",
+          "dietary": ["vegetarian"]
+        },
+        {
+          "name": "Falafel Plate",
+          "description": "House-made falafel, hummus, tahini, salad, and pita",
+          "price": "€11.50",
+          "dietary": ["vegan", "vegetarian"]
+        },
+        {
+          "name": "Grilled Chicken Sandwich",
+          "description": "Marinated chicken, avocado, lettuce, and chipotle mayo",
+          "price": "€9.90",
+          "dietary": []
+        }
+      ]
+    },
+    {
+      "section": "Sweet Treats & Desserts",
+      "description": "Freshly baked daily",
+      "items": [
+        {
+          "name": "Baklava",
+          "description": "Traditional Turkish pastry with pistachios and honey",
+          "price": "€4.50",
+          "dietary": ["vegetarian"]
+        },
+        {
+          "name": "Tiramisu",
+          "description": "Classic Italian dessert",
+          "price": "€5.50",
+          "dietary": ["vegetarian"]
+        },
+        {
+          "name": "Apple Strudel",
+          "description": "Warm with vanilla ice cream",
+          "price": "€5.90",
+          "dietary": ["vegetarian"]
+        },
+        {
+          "name": "Vegan Chocolate Cake",
+          "description": "Rich and moist",
+          "price": "€4.90",
+          "dietary": ["vegan", "vegetarian"],
+          "popular": true
+        }
+      ]
+    }
+  ],
+  "dietary_info": {
+    "vegetarian": "Vegetarian options available in all sections",
+    "vegan": "Multiple vegan choices including plant-based milk alternatives",
+    "gluten_free": "Gluten-free bread available upon request",
+    "organic": "We use organic, fair-trade coffee and locally sourced ingredients when possible"
+  },
+  "price_range": "€10-20 per person",
+  "last_updated": "2024-10-24"
+}

@@ -1,0 +1,64 @@
+{
+  "cafe_name": "Café Morena",
+  "google_rating": "4.1/5",
+  "total_reviews": "100+",
+  "tripadvisor_rating": "3.6/5",
+  "tripadvisor_reviews": 59,
+  "restaurant_guru_rating": "4.1/5",
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "platform": "Google",
+      "text": "Amazing breakfast variety! The international menu has options for everyone. I tried the Turkish breakfast and it was authentic and delicious. The Moroccan tiles create such a unique atmosphere.",
+      "date": "March 2024",
+      "verified": true
+    },
+    {
+      "author": "Thomas K.",
+      "rating": 4,
+      "platform": "TripAdvisor",
+      "text": "Friendly staff and spectacular service. The Continental breakfast was fresh and well-presented. Coffee could be better, but overall a great experience in Wedding.",
+      "date": "February 2024",
+      "verified": true
+    },
+    {
+      "author": "Maria L.",
+      "rating": 5,
+      "platform": "Google",
+      "text": "Guter Kaffee und gemütliche Atmosphäre! Perfect spot for weekend brunch with friends. The vegetarian options are excellent.",
+      "date": "January 2024",
+      "verified": true
+    },
+    {
+      "author": "Alex B.",
+      "rating": 4,
+      "platform": "Restaurant Guru",
+      "text": "Mouthwatering breakfast with beautiful presentation. The American breakfast portion was generous. A bit pricey but worth it for the quality.",
+      "date": "December 2023",
+      "verified": true
+    },
+    {
+      "author": "Julia S.",
+      "rating": 5,
+      "platform": "Google",
+      "text": "40 years of tradition and you can taste it! The Spanish breakfast reminded me of holidays in Barcelona. Highly recommend for breakfast lovers.",
+      "date": "November 2023",
+      "verified": true
+    }
+  ],
+  "highlights": [
+    "Mouthwatering breakfast variety with options for everyone",
+    "Friendly staff and spectacular service",
+    "Unique Moroccan palace tiles create special atmosphere",
+    "International menu from Continental to Turkish to American",
+    "40-year heritage in Berlin"
+  ],
+  "average_ratings": {
+    "food_quality": 4.5,
+    "service": 4.3,
+    "atmosphere": 4.4,
+    "value": 3.8,
+    "breakfast_quality": 4.5
+  }
+}
